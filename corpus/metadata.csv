@@ -1,0 +1,16 @@
+doc_id,title,issuer,date,status,superseded_by,pages_or_equiv,word_count,parsing_notes
+RBI_DL_2022,Guidelines on Digital Lending,RBI,2022-09-02,superseded,RBI_DL_2025,6,2799,HTML notification table layout; contains Annexure-I regulatory provisions.
+RBI_DLG_2023,Guidelines on Default Loss Guarantee (DLG) in Digital Lending,RBI,2023-06-08,superseded,RBI_DL_2025,3,1542,Numbered clauses 1-14; footnotes embedded in main table cell.
+RBI_DL_2025,"Reserve Bank of India (Digital Lending) Directions, 2025",RBI,2025-05-08,active,,14,6383,Consolidates and repeals 2022 DL guidelines and 2023 DLG guidelines; chapter-wise headings.
+RBI_PPI_MD,Master Direction on Prepaid Payment Instruments (PPIs),RBI,2021-08-27,active,,28,13042,"Long master direction (~35 pages equivalent) with KYC, reload, and interoperability tables."
+RBI_CARD_MD,Master Direction – Credit Card and Debit Card – Issuance and Conduct Directions,RBI,2022-04-21,active,,25,11384,"Multi-chapter master direction (~32 pages); includes billing cycle, unsolicited card, and closure rules."
+RBI_DPSC_MD,Master Direction on Digital Payment Security Controls,RBI,2021-02-18,active,,14,6388,"Covers internet banking, mobile payments, and card security controls (~22 pages)."
+RBI_KFS_2024,Key Facts Statement (KFS) for Loans & Advances,RBI,2024-04-15,active,,2,1160,Contains Annex A/B/C templates for APR computation and KFS format (~10 pages).
+RBI_PENAL_2023,Fair Practices Code for Lenders – Charging of Penal Charges in Loan Accounts,RBI,2023-08-18,active,,9,4357,Prohibits penal interest capitalization; standard circular (~5 pages).
+RBI_PA_PG_2020,Guidelines on Regulation of Payment Aggregators and Payment Gateways,RBI,2020-03-17,active,,10,4734,"Net-worth criteria, escrow account operation, and merchant onboarding rules (~12 pages)."
+RBI_TOKEN_2021,Tokenisation – Card Transactions: Permitting Card-on-File Tokenisation (CoFT),RBI,2021-09-07,active,,1,839,Prohibits merchants/PAs from storing actual card data (~5 pages).
+RBI_EMANDATE_2021,Processing of e-mandates for recurring transactions – Enhancement of limit,RBI,2021-12-04,active,,1,261,AFA exemption limits and pre-debit notification rules (~4 pages).
+RBI_UPILITE_2022,Framework for Facilitating Small Value Digital Payments in Offline Mode,RBI,2022-01-03,active,,1,102,Per-transaction and total wallet balance caps for offline digital payments (~5 pages).
+RBI_OUTSOURCE_2023,Master Direction on Outsourcing of Information Technology Services,RBI,2023-04-10,active,,16,7638,"Third-party IT vendor governance, business continuity, and exit clauses (~25 pages)."
+RBI_VISION_2025,Payments Vision 2025,RBI,2022-06-17,active,,16,7222,"5-pillar strategy (Integrity, Inclusion, Innovation, Institutionalisation, Internationalisation) (~20 pages)."
+MEITY_DPDP_2023,"The Digital Personal Data Protection Act, 2023",MeitY / Gazette of India,2023-08-11,active,,21,10664,"Bilingual Gazette PDF (Hindi on initial pages, English text in second half); repeated Gazette header."

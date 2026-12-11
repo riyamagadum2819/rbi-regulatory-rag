@@ -1,0 +1,167 @@
+[
+  {
+    "doc_id": "RBI_DL_2022",
+    "title": "Guidelines on Digital Lending",
+    "issuer": "RBI",
+    "date": "2022-09-02",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12382&Mode=0",
+    "type": "html",
+    "status": "superseded",
+    "superseded_by": "RBI_DL_2025",
+    "parsing_notes": "HTML notification table layout; contains Annexure-I regulatory provisions."
+  },
+  {
+    "doc_id": "RBI_DLG_2023",
+    "title": "Guidelines on Default Loss Guarantee (DLG) in Digital Lending",
+    "issuer": "RBI",
+    "date": "2023-06-08",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12514&Mode=0",
+    "type": "html",
+    "status": "superseded",
+    "superseded_by": "RBI_DL_2025",
+    "parsing_notes": "Numbered clauses 1-14; footnotes embedded in main table cell."
+  },
+  {
+    "doc_id": "RBI_DL_2025",
+    "title": "Reserve Bank of India (Digital Lending) Directions, 2025",
+    "issuer": "RBI",
+    "date": "2025-05-08",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12848&Mode=0",
+    "type": "html",
+    "status": "active",
+    "superseded_by": null,
+    "parsing_notes": "Consolidates and repeals 2022 DL guidelines and 2023 DLG guidelines; chapter-wise headings."
+  },
+  {
+    "doc_id": "RBI_PPI_MD",
+    "title": "Master Direction on Prepaid Payment Instruments (PPIs)",
+    "issuer": "RBI",
+    "date": "2021-08-27",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12156",
+    "type": "html",
+    "status": "active",
+    "superseded_by": null,
+    "parsing_notes": "Long master direction (~35 pages equivalent) with KYC, reload, and interoperability tables."
+  },
+  {
+    "doc_id": "RBI_CARD_MD",
+    "title": "Master Direction – Credit Card and Debit Card – Issuance and Conduct Directions",
+    "issuer": "RBI",
+    "date": "2022-04-21",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12300",
+    "type": "html",
+    "status": "active",
+    "superseded_by": null,
+    "parsing_notes": "Multi-chapter master direction (~32 pages); includes billing cycle, unsolicited card, and closure rules."
+  },
+  {
+    "doc_id": "RBI_DPSC_MD",
+    "title": "Master Direction on Digital Payment Security Controls",
+    "issuer": "RBI",
+    "date": "2021-02-18",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12032",
+    "type": "html",
+    "status": "active",
+    "superseded_by": null,
+    "parsing_notes": "Covers internet banking, mobile payments, and card security controls (~22 pages)."
+  },
+  {
+    "doc_id": "RBI_KFS_2024",
+    "title": "Key Facts Statement (KFS) for Loans & Advances",
+    "issuer": "RBI",
+    "date": "2024-04-15",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=0",
+    "type": "html",
+    "status": "active",
+    "superseded_by": null,
+    "parsing_notes": "Contains Annex A/B/C templates for APR computation and KFS format (~10 pages)."
+  },
+  {
+    "doc_id": "RBI_PENAL_2023",
+    "title": "Fair Practices Code for Lenders – Charging of Penal Charges in Loan Accounts",
+    "issuer": "RBI",
+    "date": "2023-08-18",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12527&Mode=0",
+    "type": "html",
+    "status": "active",
+    "superseded_by": null,
+    "parsing_notes": "Prohibits penal interest capitalization; standard circular (~5 pages)."
+  },
+  {
+    "doc_id": "RBI_PA_PG_2020",
+    "title": "Guidelines on Regulation of Payment Aggregators and Payment Gateways",
+    "issuer": "RBI",
+    "date": "2020-03-17",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11822&Mode=0",
+    "type": "html",
+    "status": "active",
+    "superseded_by": null,
+    "parsing_notes": "Net-worth criteria, escrow account operation, and merchant onboarding rules (~12 pages)."
+  },
+  {
+    "doc_id": "RBI_TOKEN_2021",
+    "title": "Tokenisation – Card Transactions: Permitting Card-on-File Tokenisation (CoFT)",
+    "issuer": "RBI",
+    "date": "2021-09-07",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12159&Mode=0",
+    "type": "html",
+    "status": "active",
+    "superseded_by": null,
+    "parsing_notes": "Prohibits merchants/PAs from storing actual card data (~5 pages)."
+  },
+  {
+    "doc_id": "RBI_EMANDATE_2021",
+    "title": "Processing of e-mandates for recurring transactions – Enhancement of limit",
+    "issuer": "RBI",
+    "date": "2021-12-04",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12202&Mode=0",
+    "type": "html",
+    "status": "active",
+    "superseded_by": null,
+    "parsing_notes": "AFA exemption limits and pre-debit notification rules (~4 pages)."
+  },
+  {
+    "doc_id": "RBI_UPILITE_2022",
+    "title": "Framework for Facilitating Small Value Digital Payments in Offline Mode",
+    "issuer": "RBI",
+    "date": "2022-01-03",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12217&Mode=0",
+    "type": "html",
+    "status": "active",
+    "superseded_by": null,
+    "parsing_notes": "Per-transaction and total wallet balance caps for offline digital payments (~5 pages)."
+  },
+  {
+    "doc_id": "RBI_OUTSOURCE_2023",
+    "title": "Master Direction on Outsourcing of Information Technology Services",
+    "issuer": "RBI",
+    "date": "2023-04-10",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12486",
+    "type": "html",
+    "status": "active",
+    "superseded_by": null,
+    "parsing_notes": "Third-party IT vendor governance, business continuity, and exit clauses (~25 pages)."
+  },
+  {
+    "doc_id": "RBI_VISION_2025",
+    "title": "Payments Vision 2025",
+    "issuer": "RBI",
+    "date": "2022-06-17",
+    "url": "https://www.rbi.org.in/Scripts/PublicationVisionDocuments.aspx?Id=1202",
+    "type": "html",
+    "status": "active",
+    "superseded_by": null,
+    "parsing_notes": "5-pillar strategy (Integrity, Inclusion, Innovation, Institutionalisation, Internationalisation) (~20 pages)."
+  },
+  {
+    "doc_id": "MEITY_DPDP_2023",
+    "title": "The Digital Personal Data Protection Act, 2023",
+    "issuer": "MeitY / Gazette of India",
+    "date": "2023-08-11",
+    "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf",
+    "type": "pdf",
+    "status": "active",
+    "superseded_by": null,
+    "parsing_notes": "Bilingual Gazette PDF (Hindi on initial pages, English text in second half); repeated Gazette header."
+  }
+]

@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local model cache (downloaded automatically on first run)
+.cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
